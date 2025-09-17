@@ -1,0 +1,19 @@
+blueprints = [
+    "app.resources.home:home",
+    "app.resources.certificado:certificado_bp",
+    "app.resources.universidad:universidad_bp",
+    "app.resources.cargo:cargo_bp",
+    "app.resources.categoria_cargo:categoria_cargo_bp",
+    "app.resources.especialidad:especialidad_bp",
+    "app.resources.tipo_especialidad:tipo_especialidad_bp",
+    "app.resources.grupo:grupo_bp",
+    "app.resources.usuario:usuario_bp",
+    "app.resources.materia:materia_bp",
+    "app.resources.tipo_dedicacion:tipo_dedicacion_bp",
+    "app.resources.autoridad:autoridad_bp",
+    "app.resources.departamento:departamento_bp",
+    "app.resources.grado:grado_bp",
+    "app.resources.orientacion:orientacion_bp",
+    "app.resources.plan:plan_bp",
+    "app.resources.facultad:facultad_bp"
+]
